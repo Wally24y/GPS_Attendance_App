@@ -1,0 +1,47 @@
+name: gps_attendance_app
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_local_notifications: ^17.0.0
+  cupertino_icons: ^1.0.8
+
+  # --- FIREBASE STACK ---
+  firebase_core: ^4.7.0
+  firebase_auth: ^6.4.0
+  cloud_firestore: ^6.3.0
+  firebase_storage: ^13.3.0
+  firebase_messaging: ^16.2.0
+
+  # --- SECURITY & UTILITIES ---
+  shared_preferences: ^2.5.5
+  uuid: ^4.5.3
+  image_picker: ^1.1.2
+
+  # --- LOCATION ---
+  geolocator: ^14.0.2
+  intl: ^0.20.2
+  pdf: ^3.12.0
+  printing: ^5.14.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.13.1
+
+# 👇 MUST BE HERE (NOT inside dev_dependencies)
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/app_icon.png"
+
+flutter:
+  uses-material-design: true

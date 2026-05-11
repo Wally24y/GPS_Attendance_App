@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "815931662407",
+    "project_id": "gaa-12345",
+    "storage_bucket": "gaa-12345.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:815931662407:android:856081c7f024d518c41162",
+        "android_client_info": {
+          "package_name": "com.example.gps_attendance_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDbUe5IHQ1H65kXMszlxRAz15JUkf08Yso"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
